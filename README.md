@@ -2,7 +2,8 @@
 Simple scope project made with Rust
 
 # Preview 
-![Uploading image.png…]()
+<img width="480" height="90" alt="image" src="https://github.com/user-attachments/assets/78c75bf3-8fa9-4c92-a33b-baf72748e991" />
+
 
 
 # How to run it?
